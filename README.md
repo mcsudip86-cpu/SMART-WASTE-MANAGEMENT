@@ -1,0 +1,2 @@
+# SMART-WASTE-MANAGEMENT
+SENSOR GUIDED WASTE SEGERETION nd python fill level alerts
