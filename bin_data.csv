@@ -1,0 +1,9 @@
+bin_id,is_metal,moisture,material,distance_cm
+BIN-01,0,80,organic,10
+BIN-02,0,15,plastic,50
+BIN-03,1,20,metal,12
+BIN-04,0,10,paper,70
+BIN-05,1,70,metal,40
+BIN-06,0,abc,plastic,30
+BIN-07,0,20,paper,-5
+,0,30,paper,20
